@@ -1,12 +1,6 @@
 <?php
-/*
- * FILE: setoran.php
- * FUNGSI: Halaman daftar setoran hafalan nadzom dari MySQL.
- * ALUR: Muat koneksi -> ambil baris tabel setoran dari MySQL -> tampilkan HTML.
- */
 
-// ALUR 1 Panggil koneksi database MySQL
-require 'koneksi.php';
+require 'koneksi.php'; // ALUR 1 Panggil koneksi database MySQL
 
 // ALUR 2 Ambil semua data setoran dari MySQL (diurutkan dari yang terbaru)
 $hasil = $conn->query('SELECT * FROM setoran ORDER BY id DESC');
@@ -48,9 +42,9 @@ $hasil = $conn->query('SELECT * FROM setoran ORDER BY id DESC');
         <tr>
           <th>No</th>
           <th>Nama</th>
-          <th>Kitab</th>
-          <th>Bait (int)</th>
-          <th>Nilai (float)</th>
+        <th>Kitab</th>
+        <th>Bait (int)</th>
+      <th>Nilai (float)</th>
           <th>Lulus (bool)</th>
           <th>Catatan (null)</th>
           <th>Aksi</th>
@@ -66,7 +60,7 @@ $hasil = $conn->query('SELECT * FROM setoran ORDER BY id DESC');
             <?php
             // Konversi tipe data dari MySQL ke tipe data PHP agar jelas saat ditampilkan
             $jumlahBait = (int) $row['jumlah_bait'];
-            $nilai      = (float) $row['nilai'];
+          $nilai      = (float) $row['nilai'];
             $lulus      = (bool) $row['lulus'];
             $catatan    = $row['catatan']; // Bernilai null jika kolom DB NULL
             ?>
