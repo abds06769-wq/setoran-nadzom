@@ -59,22 +59,22 @@ function esc($teks) {
 
   <!-- Bagan Struktur Kelas -->
      <div class="struktur-wrapper">
-      <!-- Tingkat 1: Wali Kelas -->
+      <!-- Tingkat Wali Kelas -->
       <div class="struktur-level level-wali">
         <div class="struktur-card card-wali">
           <span class="jabatan-badge"><?= esc($strukturKelas['wali_kelas']['jabatan']) ?></span>
           <h3><?= esc($strukturKelas['wali_kelas']['nama']) ?></h3>
-          <p><?= esc($strukturKelas['wali_kelas']['ket']) ?></p>
+     <p><?= esc($strukturKelas['wali_kelas']['ket']) ?></p>
         </div>
       </div>
 
       <div class="struktur-garis-vertikal"></div>
 
-      <!-- Tingkat 2: Ketua & Wakil Ketua -->
+      <!-- Tingkat {2} Ketua & Wakil Ketua -->
       <div class="struktur-level level-dua">
         <?php foreach ($strukturKelas['inti'] as $pengurus): ?>
           <div class="struktur-card card-inti">
-            <span class="jabatan-badge"><?= esc($pengurus['jabatan']) ?></span>
+         <span class="jabatan-badge"><?= esc($pengurus['jabatan']) ?></span>
             <h3><?= esc($pengurus['nama']) ?></h3>
             <p><?= esc($pengurus['ket']) ?></p>
           </div>
@@ -88,7 +88,7 @@ function esc($teks) {
         <?php foreach ($strukturKelas['sekretaris_bendahara'] as $pengurus): ?>
           <div class="struktur-card card-pengurus">
             <span class="jabatan-badge"><?= esc($pengurus['jabatan']) ?></span>
-            <h3><?= esc($pengurus['nama']) ?></h3>
+      <h3><?= esc($pengurus['nama']) ?></h3>
             <p><?= esc($pengurus['ket']) ?></p>
           </div>
         <?php endforeach; ?>
@@ -102,7 +102,7 @@ function esc($teks) {
         <?php foreach ($strukturKelas['seksi'] as $seksi): ?>
           <div class="struktur-card card-seksi">
             <span class="jabatan-badge"><?= esc($seksi['jabatan']) ?></span>
-            <h3><?= esc($seksi['nama']) ?></h3>
+        <h3><?= esc($seksi['nama']) ?></h3>
             <p><?= esc($seksi['ket']) ?></p>
           </div>
         <?php endforeach; ?>

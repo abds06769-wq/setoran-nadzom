@@ -2,7 +2,7 @@
 //  Konfigurasi server MySQL (sesuai default XAMPP)
 $host = 'localhost';
 $user = 'root';
-$pass = '';          // Isi password jika MySQL kamu memakai password (misal: 'rahasia')
+$pass = ''; //ini keterangan Isi password jika MySQL kamu memakai password (misal: 'rahasia')
 $db   = 'db_nadzom'; // Nama database yang dibuat dari database.sql
 
 //  Membuat koneksi ke MySQL menggunakan ekstensi mysqli
