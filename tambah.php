@@ -13,7 +13,7 @@ require 'data.php';
 
 <div class="container">
   <div class="header-utama">
-    <img src="https://i0.wp.com/www.uim.ac.id/wp-content/uploads/2025/10/Logo_Universitas_Islam_Madura.png?ssl=1" alt="Logo" class="logo">
+    <img src="https://pbs.twimg.com/profile_images/1150011015045586944/3St_Mtpj_400x400.jpg" alt="Logo" class="logo">
     <div class="header-text">
       <h1>Tambah Setoran Hafalan Nadzom</h1>
       <p class="subjudul">Input Data Setoran Santri</p>

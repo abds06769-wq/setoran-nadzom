@@ -1,9 +1,4 @@
 <?php
-/*
- * FILE: setoran.php
- * FUNGSI: Halaman daftar setoran hafalan nadzom dari MySQL.
- * ALUR: Muat koneksi -> ambil baris tabel setoran dari MySQL -> tampilkan HTML.
- */
 
 // ALUR 1 Panggil koneksi database MySQL
 require 'koneksi.php';
@@ -24,7 +19,7 @@ $hasil = $conn->query('SELECT * FROM setoran ORDER BY id DESC');
 
 <div class="container">
   <div class="header-utama">
-    <img src="https://i0.wp.com/www.uim.ac.id/wp-content/uploads/2025/10/Logo_Universitas_Islam_Madura.png?ssl=1" alt="Logo" class="logo">
+    <img src="https://pbs.twimg.com/profile_images/1150011015045586944/3St_Mtpj_400x400.jpg" alt="Logo" class="logo">
     <div class="header-text">
       <h1>Buku Setoran Hafalan Nadzom</h1>
       <p class="subjudul">Daftar Setoran &amp; Evaluasi Hafalan Santri</p>

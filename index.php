@@ -1,9 +1,4 @@
 <?php
-/*
- * FILE: index.php
- * FUNGSI: Halaman utama (layar awal) untuk menampilkan Struktur Kelas.
- * ALUR: Muat data struktur kelas dari data.php -> tampilkan bagan struktur & menu navigasi.
- */
 
 require 'data.php';
 
@@ -24,12 +19,37 @@ function esc($teks) {
 
 <div class="container">
   <div class="header-utama">
-    <img src="https://i0.wp.com/www.uim.ac.id/wp-content/uploads/2025/10/Logo_Universitas_Islam_Madura.png?ssl=1" alt="Logo" class="logo">
+    <img src="https://pbs.twimg.com/profile_images/1150011015045586944/3St_Mtpj_400x400.jpg" alt="Logo" class="logo">
     <div class="header-text">
       <h1>Struktur Organisasi Kelas</h1>
       <p class="subjudul"><?= esc($infoKelas['nama_kelas']) ?> &bull; Tahun Ajaran <?= esc($infoKelas['tahun_ajaran']) ?></p>
     </div>
   </div>
+
+
+    <!-- Visi & Misi Pondok Pesantren -->
+  <div class="card visi-misi-card">
+     <img src="https://pbs.twimg.com/profile_images/1150011015045586944/3St_Mtpj_400x400.jpg" alt="Logo" class="logo">
+    <div class="visi-misi-header">
+      <span class="jabatan-badge">Visi &amp; Misi</span>
+      <h2><?= esc($visiMisi['lembaga']) ?></h2>
+    </div>
+
+    <div class="visi-misi-grid">
+      <div class="visi-box">
+        <h3>Visi</h3>
+        <p><?= esc($visiMisi['visi']) ?></p>
+      </div>
+
+      <div class="misi-box">
+        <h3>Misi</h3>
+        <ol class="misi-list">
+          <?php foreach ($visiMisi['misi'] as $poin): ?>
+            <li><?= esc($poin) ?></li>
+          <?php endforeach; ?>
+        </ol>
+      </div>
+    </div>
 
   <!-- Menu Navigasi -->
   <nav class="nav-menu">
@@ -89,7 +109,7 @@ function esc($teks) {
       </div>
     </div>
 
-    
+
   </div>
 </div>
 
