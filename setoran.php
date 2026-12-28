@@ -73,7 +73,13 @@ $hasil = $conn->query('SELECT * FROM setoran ORDER BY id DESC');
               <td><?= $lulus ? 'Lulus (true)' : 'Ulang (false)' ?></td>
               <td><?= $catatan === null ? 'null' : htmlspecialchars($catatan) ?></td>
               <td>
-                <a href="edit.php?id=<?= (int) $row['id'] ?>" class="btn-edit">Edit</a>
+                <div class="aksi-buttons">
+                  <a href="edit.php?id=<?= (int) $row['id'] ?>" class="btn-edit">Edit</a>
+                  <form method="POST" action="proses.php" class="form-inline" onsubmit="return confirm('Yakin ingin menghapus data ini?');">
+                    <input type="hidden" name="id" value="<?= (int) $row['id'] ?>">
+                    <button type="submit" name="hapus_satu" value="1" class="btn-hapus-satu">Hapus</button>
+                  </form>
+                </div>
               </td>
             </tr>
           <?php endwhile; ?>

@@ -11,6 +11,24 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 
+    // Jika tombol "Hapus" per baris diklik
+    if (isset($_POST['hapus_satu'])) {
+        $id = filter_input(INPUT_POST, 'id', FILTER_VALIDATE_INT);
+
+        if ($id) {
+            $stmt = $conn->prepare('DELETE FROM setoran WHERE id = ?');
+
+            if ($stmt) {
+                $stmt->bind_param('i', $id);
+                $stmt->execute();
+                $stmt->close();
+            }
+        }
+
+        header('Location: setoran.php');
+        exit;
+    }
+
     // Ambil & ubah tipe data input form
     $nama       = trim($_POST['nama'] ?? '');
     $kitab      = $_POST['kitab'] ?? '';

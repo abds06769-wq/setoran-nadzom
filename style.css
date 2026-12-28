@@ -232,6 +232,16 @@ th {
   overflow-x: auto;
 }
 
+.aksi-buttons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-inline {
+  margin: 0;
+}
+
 .btn-edit {
   display: inline-block;
   padding: 5px 10px;
@@ -241,10 +251,26 @@ th {
   font-weight: bold;
   color: #fff;
   background: #1b6b45;
+  line-height: 1.2;
 }
 
 .btn-edit:hover {
   background: #155336;
+}
+
+.btn-hapus-satu {
+  margin-top: 0;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #fff;
+  background: #c0392b;
+  line-height: 1.2;
+}
+
+.btn-hapus-satu:hover {
+  background: #a53125;
 }
 
 /*  Bagan struktur organisasi kelas */
