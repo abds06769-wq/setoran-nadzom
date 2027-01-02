@@ -57,5 +57,6 @@ require 'data.php';
   </div>
 </div>
 
+<script src="tema.js"></script>
 </body>
 </html>

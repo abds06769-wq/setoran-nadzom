@@ -96,5 +96,6 @@ $hasil = $conn->query('SELECT * FROM setoran ORDER BY id DESC');
   </div>
 </div>
 
+<script src="tema.js"></script>
 </body>
 </html>

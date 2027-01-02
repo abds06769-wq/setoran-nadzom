@@ -24,6 +24,7 @@ function esc($teks) {
       <h1>Struktur Organisasi Kelas</h1>
       <p class="subjudul"><?= esc($infoKelas['nama_kelas']) ?> &bull; Tahun Ajaran <?= esc($infoKelas['tahun_ajaran']) ?></p>
     </div>
+    <button type="button" id="toggle-tema" class="btn-tema">Mode Gelap</button>
   </div>
 
 
@@ -65,7 +66,7 @@ function esc($teks) {
           <span class="jabatan-badge"><?= esc($strukturKelas['wali_kelas']['jabatan']) ?></span>
           <h3><?= esc($strukturKelas['wali_kelas']['nama']) ?></h3>
      <p><?= esc($strukturKelas['wali_kelas']['ket']) ?></p>
-        </div>
+         </div>
       </div>
 
       <div class="struktur-garis-vertikal"></div>
@@ -113,5 +114,6 @@ function esc($teks) {
   </div>
 </div>
 
+<script src="tema.js"></script>
 </body>
 </html>

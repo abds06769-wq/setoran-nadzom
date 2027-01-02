@@ -452,6 +452,124 @@ th {
   margin-top: 6px;
 }
 
+/*  Tombol & Tema Layar Gelap / Terang */
+.btn-tema {
+  margin-top: 0;
+  margin-left: auto;
+  padding: 9px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  background: #374151;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.btn-tema:hover {
+  background: #1f2937;
+}
+
+body.dark {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+body.dark .card,
+body.dark .header-utama,
+body.dark .nav-menu {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark .visi-box h3,
+body.dark .misi-box h3 {
+  color: #6ee7b7;
+}
+
+body.dark .subjudul,
+body.dark .struktur-card p,
+body.dark .catatan-edit {
+  color: #9ca3af;
+}
+
+body.dark .struktur-card,
+body.dark .visi-box,
+body.dark .misi-box {
+  background: #182230;
+  border-color: #374151;
+}
+
+body.dark .card-wali {
+  background: linear-gradient(180deg, #1b3127, #182230);
+}
+
+body.dark .struktur-card h3,
+body.dark .visi-box p,
+body.dark .misi-list {
+  color: #e5e7eb;
+}
+
+body.dark .visi-box h3,
+body.dark .misi-box h3 {
+  border-bottom-color: #374151;
+}
+
+body.dark .struktur-seksi-judul,
+body.dark .jabatan-badge {
+  background: #22382d;
+  border-color: #355a47;
+  color: #6ee7b7;
+}
+
+body.dark .struktur-garis-vertikal {
+  background: #4b6b5a;
+}
+
+body.dark th {
+  background: #263244;
+}
+
+body.dark th,
+body.dark td {
+  border-color: #374151;
+}
+
+body.dark input,
+body.dark select {
+  background: #111827;
+  color: #f3f4f6;
+  border-color: #4b5563;
+}
+
+body.dark .nav-link {
+  background: #263244;
+  color: #a7f3d0;
+}
+
+body.dark .nav-link:hover {
+  background: #334155;
+}
+
+body.dark .btn-kembali {
+  background: #374151;
+  color: #f3f4f6;
+}
+
+body.dark .btn-kembali:hover {
+  background: #4b5563;
+}
+
+body.dark .btn-tema {
+  background: #eab308;
+  color: #111827;
+}
+
+body.dark .btn-tema:hover {
+  background: #facc15;
+}
+
 @media (max-width: 600px) {
   .level-dua,
   .level-seksi,
@@ -462,6 +580,10 @@ th {
   .header-utama {
     flex-direction: column;
     text-align: center;
+  }
+
+  .btn-tema {
+    margin-left: 0;
   }
 
   .header-tabel {
